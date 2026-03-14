@@ -1,0 +1,20 @@
+# Author(s):    Pinkman
+# Date:         2026/3/10
+# Description:  Restormer 最小化推理环境配置 (Windows 兼容)
+
+name: restormer_env
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - pytorch-cuda=11.8
+  - pip
+  - pip:
+    - gradio==4.19.2
+    - einops==0.7.0
+    - Pillow>=9.5.0
+    - numpy<2.0.0
